@@ -1,1 +1,1 @@
-Welcome to the FishLife wiki!
+Please see tabs on the right-hand-side for Wiki contents.
